@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lista de tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h1>LISTA DE TAREFAS</h1>
+
+    <input type="text" id="item" placeholder="Novo item" />
+    <input type= "date" id="data">
+    <button onclick="adicionaritem ()">Adicionar</button>
+    <ol id="lista"></ol>    
+
+    <script>
+        function adicionaritem() {
+            const texto = document.getElementById("item").value;
+            const date = document.getElementById("data").value;
+            const novoItem = document.createElement("li");
+            novoItem.textContent = texto + date;
+            document.getElementById("lista").appendChild(novoItem);
+        }
+    </script>
+
+</body>
+</html>

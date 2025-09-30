@@ -1,0 +1,19 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    background-color: rgb(120, 146, 231);
+}
+button{
+    color: rgb(0, 0, 0);
+    background-color: rgb(252, 252, 252);
+    font-size: medium;
+}
+input{
+    background-color: rgb(255, 255, 255);
+    font-size: medium;
+}
+ol{
+    font-size: medium;
+    color: white;
+}
